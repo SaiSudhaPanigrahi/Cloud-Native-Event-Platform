@@ -1,0 +1,44 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfplan
+override.tf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+venv/
+env/
+.venv
+
+# AWS
+.aws/
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Lambda
+*.zip
+package/
+
+# Secrets
+.env
+secrets.json
+*.key
+api_key.txt
+api_endpoint.txt
+
+# Windows
+Thumbs.db
+desktop.ini

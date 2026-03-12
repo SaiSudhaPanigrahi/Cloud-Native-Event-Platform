@@ -1,0 +1,24 @@
+# Copy this file to terraform.tfvars and update with your values
+
+aws_region = ""
+project_name = ""
+environment  = ""
+owner        = ""
+
+lambda_runtime     = ""
+lambda_timeout     = 
+lambda_memory_size = 
+
+log_retention_days = 
+
+api_throttle_burst_limit = 
+api_throttle_rate_limit  = 
+api_quota_limit          = 
+
+enable_xray_tracing           = 
+enable_point_in_time_recovery = 
+
+tags = {
+  CostCenter = "Engineering"
+  Team       = "Platform"
+}

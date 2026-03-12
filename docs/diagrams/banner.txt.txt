@@ -1,0 +1,15 @@
++--------------------------------------------------------------+
+¦                                                              ¦
+¦      EVENT-DRIVEN ORDER PROCESSING SYSTEM                    ¦
+¦                                                              ¦
+¦      Production-Grade Serverless Architecture on AWS         ¦
+¦                                                              ¦
+¦      ? Lambda Functions      ? API Gateway                   ¦
+¦      ? DynamoDB              ? EventBridge                   ¦
+¦      ? SQS & SNS             ? CloudWatch                    ¦
+¦      ? Terraform IaC         ? Python 3.11                   ¦
+¦                                                              ¦
+¦      Built by: Kislaya Srivastava                            ¦
+¦      AWS Certified Solutions Architect                       ¦
+¦                                                              ¦
++--------------------------------------------------------------+
